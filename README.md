@@ -1,5 +1,7 @@
 # Ice-TV
 
+![Ice-TV home screen on a Sony BRAVIA: a large centred clock over a bridge wallpaper, with a frosted-glass app dock](docs/home.jpg)
+
 A small, fast home screen for Android TV and Google TV: rotating wallpapers, a large centred clock and one
 dock, styled with Material colours taken from each wallpaper. Plain Java with no libraries or WebView.
 

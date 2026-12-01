@@ -52,7 +52,7 @@ animation. Report a speed or memory gain only if you measured it, and say how.
 
 ## 5. Never commit
 
-Signing keys, APKs, `state/`, logs, screenshots, device addresses, serial numbers, account names, or
+Signing keys, APKs, `state/`, logs, screenshots (except the README picture in `docs/`, checked for private details), device addresses, serial numbers, account names, or
 decompiled vendor code. Add wallpapers or fonts only when their licence allows redistribution, and credit them.
 
 ## 6. Before finishing
