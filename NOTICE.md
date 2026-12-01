@@ -1,5 +1,7 @@
 # Third-party material
 
+The [MIT License](LICENSE) covers this project's own code and text, not the material below.
+
 | Files | What | Licence |
 |---|---|---|
 | `core/launcher/assets/sans.ttf` | Google Sans Flex, reduced to basic Latin (`tools/fonts.py`) | SIL Open Font License 1.1, see `sans-LICENSE.txt` beside it |

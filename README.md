@@ -72,4 +72,5 @@ tools/palette.py users/yourname/wallpapers/13.jpg --light
 
 ## Licence
 
-No licence has been chosen for the code yet. Third-party fonts and photos are listed in [NOTICE.md](NOTICE.md).
+The code is under the [MIT License](LICENSE). Third-party fonts, photos and the README screenshot are not covered
+by it; their licences and owners are listed in [NOTICE.md](NOTICE.md).
