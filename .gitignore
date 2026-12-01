@@ -1,0 +1,8 @@
+out/
+keys/
+state/
+*.keystore
+*.apk
+__pycache__/
+*.log
+*.png

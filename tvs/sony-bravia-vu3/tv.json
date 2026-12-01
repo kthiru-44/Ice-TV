@@ -1,0 +1,13 @@
+{
+  "name": "Sony BRAVIA VU3 (Google TV, Android 14)",
+  "redirects": [
+    {"id": "home", "package": "com.google.android.apps.tv.launcherx",
+     "screen": "com.google.android.apps.tv.launcherx.home.HomeActivity", "action": "dock"},
+    {"id": "input", "package": "com.sony.dtv.smartui",
+     "screen": "com.sony.dtv.smartui.select.SmartSelectActivity", "action": "input"},
+    {"id": "braviaCore", "package": "com.sonypicturescore", "action": "app", "debounceMs": 1500}
+  ],
+  "standIns": [
+    {"id": "hotstar", "package": "com.disney.disneyplus", "label": "Hotstar button"}
+  ]
+}

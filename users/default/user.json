@@ -1,0 +1,34 @@
+{
+  "rotateSeconds": 60,
+  "dock": [
+    {"app": "@tv", "label": "Set-top box"},
+    {"app": "in.startv.hotstar", "label": "JioHotstar"},
+    {"app": "com.netflix.ninja", "label": "Netflix"},
+    {"app": "com.amazon.amazonvideo.livingroom", "label": "Prime Video"},
+    {"app": "com.google.android.youtube.tv", "label": "YouTube"},
+    {"app": "com.sonyliv", "label": "Sony LIV"},
+    {"app": "com.fancode.tv", "label": "FanCode"},
+    {"app": "com.spotify.tv.android", "label": "Spotify"},
+    {"app": "org.videolan.vlc", "label": "VLC"},
+    {"app": "com.android.vending", "label": "Play Store"},
+    {"app": "@settings", "label": "Settings"}
+  ],
+  "buttons": {
+    "braviaCore": "com.fancode.tv",
+    "hotstar": "in.startv.hotstar"
+  },
+  "wallpapers": [
+    {"file": "01.jpg", "light": false, "primary": "#A1C9FD", "clock": "#D2E4FF", "container": "#3B6492", "onContainer": "#FFFFFF", "surface": "#1E2023", "onSurface": "#E2E2E6"},
+    {"file": "02.jpg", "light": false, "primary": "#ABC7FF", "clock": "#D7E3FF", "container": "#1273E2", "onContainer": "#FFFFFF", "surface": "#1D2026", "onSurface": "#E0E2EC"},
+    {"file": "03.jpg", "light": false, "primary": "#FFB68A", "clock": "#FFDBC8", "container": "#E88138", "onContainer": "#1B0800", "surface": "#271E18", "onSurface": "#F1DFD6"},
+    {"file": "04.jpg", "light": false, "primary": "#AEC6FF", "clock": "#D8E2FF", "container": "#508EFF", "onContainer": "#000000", "surface": "#1D1F27", "onSurface": "#E1E2EC"},
+    {"file": "05.jpg", "light": false, "primary": "#ECBF7E", "clock": "#FFDDAF", "container": "#BA9255", "onContainer": "#0C0500", "surface": "#231F1A", "onSurface": "#EAE1D9"},
+    {"file": "06.jpg", "light": true, "primary": "#43627A", "clock": "#2A4A61", "container": "#B3D3EF", "onContainer": "#1F3F56", "surface": "#EEEDEF", "onSurface": "#1A1C1D"},
+    {"file": "07.jpg", "light": true, "primary": "#36618D", "clock": "#194973", "container": "#9CC6F7", "onContainer": "#00355C", "surface": "#EDEDF2", "onSurface": "#1A1C1F"},
+    {"file": "08.jpg", "light": true, "primary": "#7D562A", "clock": "#633F15", "container": "#996E40", "onContainer": "#000000", "surface": "#F6ECE5", "onSurface": "#1F1B17"},
+    {"file": "09.jpg", "light": true, "primary": "#325E90", "clock": "#174879", "container": "#4C77AA", "onContainer": "#FFFFFF", "surface": "#EDEDF2", "onSurface": "#1A1C1F"},
+    {"file": "10.jpg", "light": true, "primary": "#0061A3", "clock": "#00497D", "container": "#63ADFA", "onContainer": "#001F3A", "surface": "#ECEEF4", "onSurface": "#181C21"},
+    {"file": "11.jpg", "light": true, "primary": "#00629E", "clock": "#004A78", "container": "#68AFF2", "onContainer": "#002139", "surface": "#ECEEF3", "onSurface": "#191C20"},
+    {"file": "12.jpg", "light": true, "primary": "#005F9C", "clock": "#004A7A", "container": "#0079C3", "onContainer": "#FFFFFF", "surface": "#EBEEF4", "onSurface": "#181C21"}
+  ]
+}

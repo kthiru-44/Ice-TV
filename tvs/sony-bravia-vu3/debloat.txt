@@ -1,0 +1,32 @@
+# One package per line. tools/debloat.py disables only those that are currently enabled.
+# Do NOT add com.google.android.apps.tv.launcherx (the remote's app buttons launch through it)
+# or com.sonypicturescore (the Bravia Core button needs it).
+com.sony.dtv.promos
+com.sony.dtv.sonyselect
+com.sony.dtv.multiscreendemo
+com.google.android.feedback
+com.android.providers.calendar
+com.google.android.syncadapters.calendar
+com.android.camera2
+com.android.gallery3d
+com.android.printspooler
+com.android.dreams.basic
+com.android.htmlviewer
+com.google.android.play.games
+com.google.android.youtube.tvmusic
+# accessibility screen reader: remove this line if anyone using the TV needs it
+com.google.android.marvin.talkback
+com.sony.dtv.smarthelp
+com.sony.dtv.helpguidecontents
+com.sony.dtv.ecodashboard
+com.sony.dtv.sonytab
+com.sony.dtv.assistantadapter
+com.sony.dtv.m2.seeds.iot.remotestart
+com.sony.dtv.m2.seeds.iot
+com.sony.dtv.m2.seeds.auth
+# disables AirPlay
+com.sony.dtv.airplayapp
+# these turn off voice search, ambient mode and text-to-speech
+com.google.android.katniss
+com.google.android.apps.tv.dreamx
+com.google.android.tts
